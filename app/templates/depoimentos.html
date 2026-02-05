@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section">
+  <h1 class="page-title">Depoimentos de Clientes</h1>
+  <p class="page-subtitle">Avaliações reais — atendimento claro, rápido e com acompanhamento do início ao fim.</p>
+
+  <div class="reviews-grid">
+    <article class="review-card">
+      <div class="review-top">
+        <div class="stars" aria-label="5 de 5">
+          <span class="star star--on">★</span><span class="star star--on">★</span><span class="star star--on">★</span><span class="star star--on">★</span><span class="star star--on">★</span>
+        </div>
+        <div class="review-score">5,0</div>
+      </div>
+      <p class="review-text">“Atendimento rápido e sem enrolação. Me explicaram tudo e acompanharam cada etapa.”</p>
+      <div class="review-author">— Carlos M.</div>
+    </article>
+
+    <article class="review-card">
+      <div class="review-top">
+        <div class="stars" aria-label="5 de 5">
+          <span class="star star--on">★</span><span class="star star--on">★</span><span class="star star--on">★</span><span class="star star--on">★</span><span class="star star--on">★</span>
+        </div>
+        <div class="review-score">5,0</div>
+      </div>
+      <p class="review-text">“Muito claros nas orientações. Recebi a lista de documentos e o passo a passo certinho.”</p>
+      <div class="review-author">— Ana P.</div>
+    </article>
+
+    <article class="review-card">
+      <div class="review-top">
+        <div class="stars" aria-label="4 de 5">
+          <span class="star star--on">★</span><span class="star star--on">★</span><span class="star star--on">★</span><span class="star star--on">★</span><span class="star star--off">★</span>
+        </div>
+        <div class="review-score">4,0</div>
+      </div>
+      <p class="review-text">“Processo bem organizado e retorno rápido. Recomendo o serviço.”</p>
+      <div class="review-author">— João R.</div>
+    </article>
+
+    <article class="review-card">
+      <div class="review-top">
+        <div class="stars" aria-label="5 de 5">
+          <span class="star star--on">★</span><span class="star star--on">★</span><span class="star star--on">★</span><span class="star star--on">★</span><span class="star star--on">★</span>
+        </div>
+        <div class="review-score">5,0</div>
+      </div>
+      <p class="review-text">“Transparência total. Fui atualizado durante todo o andamento.”</p>
+      <div class="review-author">— Mariana S.</div>
+    </article>
+  </div>
+
+  <div class="cta-banner">
+    <div>
+      <h2>Quer uma análise do seu caso?</h2>
+      <p>Envie a notificação e receba orientação clara sobre as melhores opções.</p>
+    </div>
+    <a class="button" href="{{ url_for('contato') }}">Solicitar análise</a>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"/>
+  <title>{{ title if title else "My Site" }}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+  <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}"/>
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"/>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+
+      <a class="brand" href="{{ url_for('home') }}">
+        <img src="{{ url_for('static', filename='img/logo.png') }}" alt="DR Multas e Infrações" class="brand__logo">
+      </a>
+
+      <nav class="nav">
+        <a class="nav__link" href="{{ url_for('home') }}">Home</a>
+        <a class="nav__link" href="{{ url_for('sobre') }}">Sobre</a>
+        <a class="nav__link" href="{{ url_for('documentos') }}">Documentos</a>
+        <a class="nav__link" href="{{ url_for('contato') }}">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 Desenvolvido por @wamjrfox</span>
+    </div>
+  </footer>
+</body>
+</html>

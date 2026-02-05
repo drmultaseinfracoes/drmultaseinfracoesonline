@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h1>Sobre</h1>
+
+<img src="{{ url_for('static', filename='img/sobre.png') }}"
+     alt="Minha foto"
+     class="foto-sobre"
+     style="width:80%; height:auto; display:block; margin: 20px auto; border-radius:16px;">
+
+
+<div class="card">
+ <!--<h2>Exemplo de texto</h2> -->
+  <p>NÃO PAGUE MULTAS SEM ANTES NOS CONSULTAR.</p>
+</div>
+
+{% endblock %}

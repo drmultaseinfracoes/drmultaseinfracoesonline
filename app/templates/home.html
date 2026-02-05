@@ -1,0 +1,129 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<section class="hero hero--modern">
+  <div class="hero__content">
+    <div class="badge">Atendimento rápido • 100% online</div>
+    <h1>DR MULTAS E INFRAÇÕES</h1>
+    <p class="lead">
+      Uma experiência simples: você envia os dados, nós analisamos o caso e acompanhamos cada etapa.
+      Transparência, linguagem clara e foco em resultado.
+      Se precisar, fale conosco pelo <a class="link" href="{{ url_for('contato') }}">contato</a>.
+    </p>
+
+    <div class="cta">
+      <a class="button" href="{{ url_for('contato') }}">Solicitar análise</a>
+      <a class="button button--ghost" href="{{ url_for('servicos') }}">Ver serviços</a>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi">
+        <div class="kpi__value">24h</div>
+        <div class="kpi__label">Resposta inicial</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__value">Online</div>
+        <div class="kpi__label">Atendimento</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi__value">Clareza</div>
+        <div class="kpi__label">Sem juridiquês</div>
+      </div>
+      <a href="{{ url_for('depoimentos') }}" class="kpi-link">
+
+        <div class="kpi">
+
+          <div class="kpi__value">Depoimentos</div>
+
+          <div class="kpi__label">Clientes satisfeitos</div>
+
+        </div>
+
+      </a>
+    </div>
+  </div>
+
+  <div class="hero__card">
+
+    <!-- ✅ Card clicável que redireciona para a página Documentos -->
+    <a href="{{ url_for('documentos') }}"
+       style="text-decoration:none; color:inherit; display:block; cursor:pointer;">
+      <div class="mini-card">
+        <div class="mini-card__icon" aria-hidden="true">✦</div>
+        <div>
+          <div class="mini-card__title">Documentos</div>
+          <div class="mini-card__text">Documentos necessários para procuração.</div>
+        </div>
+      </div>
+    </a>
+
+    <div class="hero__note">
+      <strong>Dica:</strong> não perca o prazo. Envie a notificação assim que receber.
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <header class="section__head">
+    <h2>Como funciona</h2>
+    <p class="muted">Três passos para resolver do jeito certo.</p>
+  </header>
+
+  <div class="steps">
+    <article class="step card">
+      <div class="step__n">1</div>
+      <h3>Envie os dados</h3>
+      <p>Foto/arquivo da notificação + informações básicas do caso.</p>
+    </article>
+
+    <article class="step card">
+      <div class="step__n">2</div>
+      <h3>Analisamos e orientamos</h3>
+      <p>Você recebe o diagnóstico, documentos necessários e o melhor caminho.</p>
+    </article>
+
+    <article class="step card">
+      <div class="step__n">3</div>
+      <h3>Protocolamos e acompanhamos</h3>
+      <p>Organização, protocolo e atualização do andamento até o resultado.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <header class="section__head">
+    <h2>Serviços em destaque</h2>
+    <p class="muted">Uma seleção do que você encontra aqui.</p>
+  </header>
+
+  <div class="grid grid--wide">
+    <article class="card card--feature">
+      <h3>Recurso de multa</h3>
+      <p>Elaboração e revisão de recurso com base no seu caso.</p>
+      <a class="link" href="{{ url_for('servicos') }}">Ver detalhes →</a>
+    </article>
+
+    <article class="card card--feature">
+      <h3>Defesa prévia</h3>
+      <p>Orientação completa para defesa inicial e documentação.</p>
+      <a class="link" href="{{ url_for('servicos') }}">Ver detalhes →</a>
+    </article>
+
+    <article class="card card--feature">
+      <h3>Consultoria</h3>
+      <p>Tira-dúvidas e análise de viabilidade, sem enrolação.</p>
+      <a class="link" href="{{ url_for('contato') }}">Falar agora →</a>
+    </article>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div>
+    <h2>Pronta(o) para começar?</h2>
+    <p class="muted">Envie sua mensagem e receba uma orientação inicial.</p>
+  </div>
+
+  <a class="button" href="{{ url_for('contato') }}">Entrar em contato</a>
+</section>
+
+{% endblock %}

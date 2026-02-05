@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<a href="https://wa.me/5531972511155" target="_blank" style="display:block;">
+  <img src="{{ url_for('static', filename='img/whatts.png') }}"
+       alt="Chamar no WhatsApp"
+       style="max-width:260px; width:100%; height:auto; margin: 10px auto 20px; display:block; cursor:pointer;">
+</a>
+
+<h1>Contato</h1>
+<p>Envie sua mensagem que será encaminhada por e-mail.</p>
+
+{% with msgs = get_flashed_messages() %}
+  {% if msgs %}
+    <div class="card">{{ msgs[0] }}</div>
+  {% endif %}
+{% endwith %}
+
+<form class="form" method="post" action="{{ url_for('contato') }}">
+  <label>Nome
+    <input type="text" name="nome" placeholder="Seu nome" required>
+  </label>
+
+  <label>E-mail
+    <input type="email" name="email" placeholder="seuemail@exemplo.com" required>
+  </label>
+
+  <label>Mensagem
+    <textarea name="mensagem" rows="5" placeholder="Como posso ajudar?" required></textarea>
+  </label>
+
+  <button class="button" type="submit">Enviar</button>
+</form>
+
+{% endblock %}
